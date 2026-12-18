@@ -2,6 +2,8 @@
 
 **Model Arena** is an enterprise-grade MLOps platform for safely releasing Machine Learning models into production using **Shadow Testing**, **Deterministic Canary Rollouts**, and **Autonomous Evidence-Based Rollback**.
 
+[What happens when feedback arrives before the second prediction?](https://www.hrushi.tech/projects/model-arena/)
+
 ---
 
 ## 🏛️ System Architecture
